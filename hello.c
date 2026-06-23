@@ -2,6 +2,6 @@
 
 int	main(void)
 {
-	printf("Hello Git WSL\n");
+	printf("Hello Git Updated\n");
 	return 0;
 }
